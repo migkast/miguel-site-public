@@ -1,0 +1,1 @@
+import{t as e}from"./wheeler-protected-page.CljeOv83.js";e(`proposal`);
