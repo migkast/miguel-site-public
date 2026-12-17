@@ -1,0 +1,1 @@
+import{t as e}from"./wheeler-protected-page.CpWMPqZ0.js";e(`workspace`);
