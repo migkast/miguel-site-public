@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="description" content="Learn how to measure promotion dependence, test incremental contribution, and tell whether discounts are hiding stalled growth."><meta name="keywords" content="promotion dependence, promotion profitability, incremental contribution profit, discount impact on growth, promotion holdout test, ecommerce growth analysis"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#f4f0e8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://miguelcasteleiro.com/blog/promotions-masking-stalled-growth/"><link rel="alternate" hreflang="en" href="https://miguelcasteleiro.com/blog/promotions-masking-stalled-growth/"><link rel="alternate" hreflang="x-default" href="https://miguelcasteleiro.com/blog/promotions-masking-stalled-growth/"><meta property="og:type" content="article"><meta property="og:title" content="How to Tell If Promotions Are Masking Stalled Growth"><meta property="og:description" content="Learn how to measure promotion dependence, test incremental contribution, and tell whether discounts are hiding stalled growth."><meta property="og:url" content="https://miguelcasteleiro.com/blog/promotions-masking-stalled-growth/"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://miguelcasteleiro.com/images/miguel-headshot.jpg"><meta property="og:image:alt" content="Miguel Casteleiro, e-commerce growth advisor"><meta property="article:published_time" content="2026-12-25T00:11:34.149Z"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="How to Tell If Promotions Are Masking Stalled Growth"><meta name="twitter:description" content="Learn how to measure promotion dependence, test incremental contribution, and tell whether discounts are hiding stalled growth."><meta name="twitter:image" content="https://miguelcasteleiro.com/images/miguel-headshot.jpg"><script type="application/ld+json">{"@graph":[{"@type":"BlogPosting","author":{"@type":"Person","name":"Miguel Casteleiro","url":"https://miguelcasteleiro.com/"},"headline":"How to Tell If Promotions Are Masking Stalled Growth","keywords":"Ecommerce Growth, Promotions, Profitability, Retail Analytics, promotion dependence, promotion profitability, incremental contribution profit, discount impact on growth, promotion holdout test, ecommerce growth analysis","publisher":{"@type":"Person","name":"Miguel Casteleiro","url":"https://miguelcasteleiro.com/"},"description":"Learn how to measure promotion dependence, test incremental contribution, and tell whether discounts are hiding stalled growth.","dateModified":"2026-12-25T00:11:34.149Z","datePublished":"2026-12-25T00:11:34.149Z","url":"https://miguelcasteleiro.com/blog/promotions-masking-stalled-growth/","mainEntityOfPage":{"@type":"WebPage","@id":"https://miguelcasteleiro.com/blog/promotions-masking-stalled-growth/"}},{"@type":"FAQPage","mainEntity":[{"name":"How long should a promotion holdout run?","@type":"Question","acceptedAnswer":{"text":"Long enough to collect a meaningful number of orders in both groups, plus a post-promotion window to catch pull-forward. The right length depends on your order volume and how often customers repurchase. A brand with a short purchase cycle can learn faster than one selling items people buy once a year.","@type":"Answer"}},{"name":"What if I can't hold anyone out of a sitewide sale?","@type":"Question","acceptedAnswer":{"text":"Use the next-best comparison and state its limits openly. Options include staggering offers across email or SMS segments, testing in one region first, or comparing against a matched non-promotional period. Before-and-after comparisons can be confounded by seasonality and other marketing, so treat them as directional rather than conclusive.","@type":"Answer"}},{"name":"Does free shipping count as a promotion in this analysis?","@type":"Question","acceptedAnswer":{"text":"Yes, if it is offered conditionally or temporarily to drive orders. The shipping subsidy is a variable cost, so it belongs in the contribution calculation. Leaving it out makes free-shipping offers look more profitable than they are.","@type":"Answer"}},{"name":"Our ROAS goes up during sales. Doesn't that prove the promotion works?","@type":"Question","acceptedAnswer":{"text":"It shows that ad spend converted better during the sale, which is often true when prices drop. It doesn't show whether those orders were incremental, whether they carried positive contribution, or whether they took sales from the following weeks. ROAS is a revenue ratio, and the question here is about profit.","@type":"Answer"}},{"name":"Does this apply to B2B companies with discounting or pricing incentives?","@type":"Question","acceptedAnswer":{"text":"The logic carries over: compare incentivised deals against a credible counterfactual and judge them on contribution rather than bookings. The data sources differ, since you would work from CRM and billing records rather than ecommerce reports, and sample sizes are usually smaller. That makes clean holdouts harder and the conclusions less certain.","@type":"Answer"}}]}],"@context":"https://schema.org"}</script><title>How to Tell If Promotions Are Masking Stalled Growth</title><link rel="stylesheet" href="/_astro/Footer.CWg5kkke.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="/" aria-label="Miguel Casteleiro home"><span class="brand-mark">MC</span><span>Miguel Casteleiro</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="/approach/">Approach</a><a href="/experience/">Experience</a><a href="/insights/">Insights</a><a href="/about/">About</a><a class="active" href="/blog/">Blog</a></nav><div class="header-actions"><div class="languages" aria-label="Language selection"><a class="active" href="/" lang="en">EN</a><a href="/pt/" lang="pt">PT</a><a href="/es/" lang="es">ES</a></div><a class="button button-small" href="/contact/">Book a discovery call</a></div></header><script type="module">var e=document.querySelector(`.menu-button`),t=document.querySelector(`#site-nav`);e?.addEventListener(`click`,()=>{let n=e.getAttribute(`aria-expanded`)===`true`;e.setAttribute(`aria-expanded`,String(!n)),t?.classList.toggle(`open`,!n)});</script><main id="main" class="blog-shell"><article class="blog-article"><header class="section blog-article-header"><div class="blog-article-kicker"><a href="/blog/">Blog</a><span aria-hidden="true">/</span><time datetime="2026-12-25T00:11:34.149Z">December 25, 2026</time></div><h1>How to Tell If Promotions Are Masking Stalled Growth</h1><p class="blog-article-deck">Learn how to measure promotion dependence, test incremental contribution, and tell whether discounts are hiding stalled growth.</p><ul class="blog-tags" aria-label="Article topics"><li>Ecommerce Growth</li><li>Promotions</li><li>Profitability</li><li>Retail Analytics</li></ul></header><div class="section blog-article-layout"><aside class="blog-article-aside" aria-label="Article information"><p class="eyebrow">Field note</p><p>By Miguel Casteleiro</p><nav class="blog-toc" aria-labelledby="blog-toc-title"><p id="blog-toc-title">In this article</p><ol><li><a href="#why-promotion-revenue-can-overstate-growth">Why promotion revenue can overstate growth</a></li><li><a href="#step-1-fix-the-revenue-definition-before-reading-the-trend">Step 1: Fix the revenue definition before reading the trend</a></li><li><a href="#step-2-put-discount-rate-next-to-net-sales">Step 2: Put discount rate next to net sales</a></li><li><a href="#step-3-measure-incremental-contribution-against-a-holdout">Step 3: Measure incremental contribution against a holdout</a></li><li><a href="#step-4-calculate-how-much-of-your-growth-promotions-support">Step 4: Calculate how much of your growth promotions support</a></li><li><a href="#what-the-increment-is-made-of">What the increment is made of</a></li><li><a href="#keep-change-or-stop-the-decision">Keep, change or stop: the decision</a></li><li><a href="#where-this-fits-in-a-wider-growth-diagnosis">Where this fits in a wider growth diagnosis</a></li><li><a href="#faq">FAQ</a></li></ol></nav><a class="blog-back-link" href="/blog/"><span aria-hidden="true">←</span> All articles</a></aside><div class="blog-prose"><p><strong>Revenue can rise during promotions while contribution profit falls. Here is how founders and finance leads can measure promotion dependence and decide what to keep.</strong></p>
+<p>Last updated: 2026-12-25</p>
+<p>The revenue chart that worries me most in a growth review is the one that looks fine. Net sales are up year on year. Under that line, the discount rate keeps creeping higher, the calendar holds more sale weeks than last year, and gross margin is quietly thinning. That chart answers "did we sell more?" It does not answer "did the business get stronger?"</p>
+<p>To tell whether promotions are masking stalled growth, you need two numbers. The first is how much of your growth the promotions really created, measured against what would have happened without them. The second is whether that extra revenue produced extra contribution profit after discounts and variable costs. If promotions account for most of your growth and the increment loses money, the business has stalled, and the dashboard has not shown it yet.</p>
+<h2 id="why-promotion-revenue-can-overstate-growth">Why promotion revenue can overstate growth</h2>
+<p>A discounted order counts as revenue whether the discount caused it or not. That gap is the problem. A promotion can raise orders and net sales in three ways that add little or nothing to the business:</p>
+<ul>
+<li><strong>Customers who would have bought anyway</strong> get a discount they didn't need.</li>
+<li><strong>Customers switch</strong> from full-price products to the discounted ones.</li>
+<li><strong>Purchases are pulled forward</strong> from the weeks after the sale into the sale window.</li>
+</ul>
+<p>The research on this is mostly from physical retail, so treat it as illustration rather than a benchmark for your brand. A study of <a href="https://dl.acm.org/doi/10.5555/2882715.2882725" rel="noopener noreferrer">promotion effectiveness at CVS</a> found that more than half of the promotions examined were not profitable. It estimated that only about 45% of gross promotional lift was incremental for that chain. A field test that removed promotions in 15 poorly performing categories reduced sales and increased profit. <a href="https://www.ey.com/content/dam/ey-unified-site/ey-com/en-uk/services/strategy-transactions/documents/ey-can-smarter-pricing-and-promotion-reduce-the-emphasis-on-discounting.pdf" rel="noopener noreferrer">EY's analysis of more than 2,000 promotion events</a> across US grocery, drug and mass-merchant retailers reported an average promotion ROI of 95% against a 100% break-even. That work covered consumer packaged goods and dates from 2016, so it is old and from a different channel. It still makes the point that promotions can fail to pay back while sales look healthy.</p>
+<p>The evidence also cuts the other way. A study of <a href="https://pubsonline.informs.org/doi/10.1287/mnsc.2017.2934" rel="noopener noreferrer">coupons in an e-market</a> found demand increased during promotions and, to a smaller degree, afterwards, with profit effects varying by firm. Promotions are not automatically value-destroying. The question is whether yours are adding value, and that needs measurement rather than a view.</p>
+<h2 id="step-1-fix-the-revenue-definition-before-reading-the-trend">Step 1: Fix the revenue definition before reading the trend</h2>
+<p>Promotion analysis falls apart quickly if marketing reports one revenue number and finance reports another. Shopify alone offers several. In its <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/sales-report" rel="noopener noreferrer">sales reports</a>, net sales means gross sales minus discounts and sales reversals, and it excludes shipping and taxes. Total sales, as described in the <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/finances-report" rel="noopener noreferrer">finance reports</a>, includes shipping, taxes, duties and fees.</p>
+<p>A deep sale on top of free shipping can make gross sales look strong, total sales look acceptable and net sales look flat, all in the same month. Pick net sales for this analysis, reconcile it with finance and keep it fixed.</p>
+<p>Define contribution profit just as explicitly, because businesses use the term inconsistently. For this exercise I'd use:</p>
+<blockquote>
+<p><strong>Contribution profit</strong> = net sales − product cost − fulfilment − shipping subsidy − payment fees − expected returns cost</p>
+</blockquote>
+<p>Decide up front whether marketing spend sits inside or outside that line, and write the definition down. If it changes halfway through the analysis, the conclusions change with it.</p>
+<h2 id="step-2-put-discount-rate-next-to-net-sales">Step 2: Put discount rate next to net sales</h2>
+<p>Before running any test, plot three lines by month for the last 18 to 24 months:</p>
+<ol>
+<li>Net sales</li>
+<li>Discount dollars as a share of gross sales</li>
+<li>Net sales from orders with no discount code or sale price applied</li>
+</ol>
+<p>The pattern to look for is a rising discount share alongside flat or falling non-promotional sales. That is a warning to investigate, not a verdict. A product launch, a change in mix, seasonality or a jump in returns can produce a similar shape. It does tell you where to look next.</p>
+<p>Check where the discounts land, too. If most discount dollars go to a handful of hero products or to returning customers, you are probably subsidising demand you already had. Shopify's <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/analytics-fields" rel="noopener noreferrer">analytics fields reference</a> separates gross sales, discounts, reversals and net sales, so this breakdown is available without custom work. One caution: Shopify's AOV is calculated after discounts but before some later order adjustments. Don't treat any dashboard's AOV as a fully netted figure without checking.</p>
+<h2 id="step-3-measure-incremental-contribution-against-a-holdout">Step 3: Measure incremental contribution against a holdout</h2>
+<p>This step decides the question. You need a credible estimate of what eligible customers would have done without the offer. The strongest way to get it is a randomised holdout: withhold the promotion from a comparable group and compare outcomes. A simple before-and-after comparison is weaker, because seasonality, other marketing and demand that would have arrived anyway all inflate the apparent lift. <a href="https://www.talon.one/blog/promotion-testing" rel="noopener noreferrer">Talon.One's guide to promotion testing</a> covers the practical mechanics of setting up these splits.</p>
+<p>Then calculate two things:</p>
+<ul>
+<li><strong>Incremental net sales</strong> = promoted group net sales − expected net sales without the promotion</li>
+<li><strong>Incremental contribution profit</strong> = promoted group contribution − expected contribution without the promotion</li>
+</ul>
+<p>Here is a simple worked example. These are illustrative numbers, not a benchmark.</p>
+<div class="blog-table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Control (no offer)</th>
+<th>Promoted group</th>
+<th>Difference</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Net sales</td>
+<td>$10,000</td>
+<td>$11,000</td>
+<td>+$1,000</td>
+</tr>
+<tr>
+<td>Contribution profit</td>
+<td>$3,000</td>
+<td>$2,700</td>
+<td>−$300</td>
+</tr>
+</tbody></table></div>
+<p>The offer added $1,000 in sales and cost $300 in contribution. A revenue report would call it a success. A P&amp;L would call it a loss. If you scale this promotion, you scale the loss.</p>
+<p>Run the comparison for a period after the promotion ends as well, not just during it. A strong sale week followed by a slump in the holdout comparison points to pull-forward. If you can't randomise, for example with a sitewide sale, the next best options are staggering the offer across email segments, testing by region, or comparing against a similar period while stating openly how much weaker that evidence is.</p>
+<h2 id="step-4-calculate-how-much-of-your-growth-promotions-support">Step 4: Calculate how much of your growth promotions support</h2>
+<p>Once you have incremental net sales from Step 3, you can answer the question at the level founders and boards care about:</p>
+<blockquote>
+<p><strong>Promotion-supported share of growth</strong> = increase in incremental net sales from promotions ÷ total net-sales growth over the same period</p>
+</blockquote>
+<p>The "increase" matters. If last year also ran promotions, compare this year's promotional increment with last year's. Using the full promotional figure would overstate their role in growth.</p>
+<p>An illustrative example:</p>
+<ul>
+<li>Net sales grew from $8.0M to $8.4M: <strong>+$400k growth</strong></li>
+<li>Incremental net sales from promotions grew from $200k to $700k: <strong>+$500k</strong></li>
+<li>Promotion-supported share = $500k ÷ $400k = <strong>125%</strong></li>
+</ul>
+<p>A result above 100% means promotions more than explain the growth. Underneath them, the rest of the business shrank. Here, sales not driven by promotions went from $7.8M to $7.7M, a $100k decline that the headline growth hid completely. A negative result tells a related story: promotions added sales while total sales fell, so the underlying decline was even larger.</p>
+<p>This ratio is only as good as the incremental estimate feeding it. If "incremental" really means "all promoted sales," the ratio will flatter promotions and hide the real problem.</p>
+<h2 id="what-the-increment-is-made-of">What the increment is made of</h2>
+<p>A positive incremental number still needs a second look. Some of these checks need cohort data, so finance and whoever owns the promotion calendar should work through them together.</p>
+<div class="blog-table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>What to check</th>
+<th>What it suggests</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Full-price sales dip during the promotion</td>
+<td>Sales of non-promoted SKUs in promoted vs. control groups</td>
+<td>Customers are switching products, not buying more</td>
+</tr>
+<tr>
+<td>Slump in the weeks after the sale</td>
+<td>Post-promotion sales vs. holdout for 2–6 weeks</td>
+<td>Purchases were pulled forward</td>
+</tr>
+<tr>
+<td>Lift concentrated in returning customers</td>
+<td>Incremental sales split by new vs. returning</td>
+<td>Existing demand is being subsidised</td>
+</tr>
+<tr>
+<td>AOV up, contribution per visitor down</td>
+<td>Units per order, discount per order, returns, contribution per eligible visitor</td>
+<td>Bigger baskets bought at a worse margin</td>
+</tr>
+<tr>
+<td>New customers acquired on discount</td>
+<td>Repeat rate and contribution of that cohort over following months</td>
+<td>Whether the promotion builds a customer base or a deal-seeking one</td>
+</tr>
+</tbody></table></div>
+<p>Two cautions. Cannibalisation is not a fixed rate. A <a href="https://hal.science/hal-02502697/" rel="noopener noreferrer">study of supermarket promotions</a> found it varied with store size and discount depth, so don't borrow someone else's percentage for your model. And don't claim long-term customer value from a promotion until you have watched that cohort buy again. A short campaign can't prove lifetime value on its own.</p>
+<h2 id="keep-change-or-stop-the-decision">Keep, change or stop: the decision</h2>
+<p>Put Step 3 and Step 4 together, and each promotion, along with your overall promotion programme, falls into one of four positions:</p>
+<div class="blog-table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Promotions support a small share of growth</th>
+<th>Promotions support most of growth (or more than all of it)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Incremental contribution is positive</strong></td>
+<td>Keep. Promotions are a useful lever on a healthy base.</td>
+<td>Keep, but treat it as a warning. The core business isn't growing on its own, and that needs fixing.</td>
+</tr>
+<tr>
+<td><strong>Incremental contribution is negative</strong></td>
+<td>Change or stop. This is the easy case; the revenue loss is small.</td>
+<td>The most dangerous position. Growth is being bought at a loss while the base declines.</td>
+</tr>
+</tbody></table></div>
+<p>My read is that the bottom-right box is where stalled brands most often hide without knowing it. Stopping promotions there will make revenue fall, and that is precisely why it rarely gets done. Leadership needs to agree ahead of time that a lower revenue figure with better contribution is the right outcome, and reset targets to match. Otherwise the first weak month brings the discounts back.</p>
+<p>"Change" covers more than stopping. Shallower discounts, narrower eligibility (new customers only, or specific SKUs), thresholds that protect margin, or fewer sale events can each move a promotion from negative to positive contribution. Retest after each change. Results vary by brand and offer, so the only reliable evidence is your own.</p>
+<h2 id="where-this-fits-in-a-wider-growth-diagnosis">Where this fits in a wider growth diagnosis</h2>
+<p>Promotion dependence is one possible cause of stalled growth, so treat it as one diagnosis among several. Weak acquisition efficiency, conversion problems and retention gaps can produce similar symptoms. In the guide to <a href="https://miguelcasteleiro.com/blog/diagnose-stalled-ecommerce-growth/" rel="noopener noreferrer">diagnosing stalled ecommerce growth from $2M to $20M</a>, Miguel Casteleiro looks at discounting, shipping subsidies and returns alongside contribution by SKU and by promotion. This article adds the calculation that tells you how much weight to give promotions in that diagnosis. For the broader question of whether growth is compounding or flattening, see <a href="https://miguelcasteleiro.com/blog/ecommerce-growth-compound-vs-stall/" rel="noopener noreferrer">ecommerce growth patterns: compound or stall</a>.</p>
+<p>If the analysis shows heavy promotion dependence, the next step is setting targets that make it visible. Growth targets built on net sales alone reward discounting. Targets that include contribution margin and payback, as covered in <a href="https://miguelcasteleiro.com/blog/profitable-ecommerce-targets/" rel="noopener noreferrer">profitable ecommerce targets</a>, make the trade-off part of every review. That work also depends on marketing and finance using the same numbers. <a href="https://miguelcasteleiro.com/blog/align-ecommerce-finance-marketing-growth/" rel="noopener noreferrer">Aligning ecommerce finance and marketing</a> covers how to get there.</p>
+<h2 id="faq">FAQ</h2>
+<h3>How long should a promotion holdout run?</h3>
+<p>Long enough to collect a meaningful number of orders in both groups, plus a post-promotion window to catch pull-forward. The right length depends on your order volume and how often customers repurchase. A brand with a short purchase cycle can learn faster than one selling items people buy once a year.</p>
+<h3>What if I can't hold anyone out of a sitewide sale?</h3>
+<p>Use the next-best comparison and state its limits openly. Options include staggering offers across email or SMS segments, testing in one region first, or comparing against a matched non-promotional period. Before-and-after comparisons can be confounded by seasonality and other marketing, so treat them as directional rather than conclusive.</p>
+<h3>Does free shipping count as a promotion in this analysis?</h3>
+<p>Yes, if it is offered conditionally or temporarily to drive orders. The shipping subsidy is a variable cost, so it belongs in the contribution calculation. Leaving it out makes free-shipping offers look more profitable than they are.</p>
+<h3>Our ROAS goes up during sales. Doesn't that prove the promotion works?</h3>
+<p>It shows that ad spend converted better during the sale, which is often true when prices drop. It doesn't show whether those orders were incremental, whether they carried positive contribution, or whether they took sales from the following weeks. ROAS is a revenue ratio, and the question here is about profit.</p>
+<h3>Does this apply to B2B companies with discounting or pricing incentives?</h3>
+<p>The logic carries over: compare incentivised deals against a credible counterfactual and judge them on contribution rather than bookings. The data sources differ, since you would work from CRM and billing records rather than ecommerce reports, and sample sizes are usually smaller. That makes clean holdouts harder and the conclusions less certain.</p></div></div></article><section id="blog-closing-cta" class="section section-signal blog-closing-cta"><p class="eyebrow">Your next growth stage</p><h2>Let&rsquo;s grow your company.</h2><p>We&rsquo;ll find the real constraint, build the plan and turn it into profitable revenue.</p><a class="button" href="/contact/">Build your growth plan</a></section></main><aside class="blog-persistent-cta" data-blog-persistent data-closing-id="blog-closing-cta" aria-label="Grow your company"><div><span>Your next growth stage</span><strong>Turn the real constraint into profitable growth.</strong></div><a class="button button-small" href="/contact/">Let&rsquo;s grow your company</a></aside><script type="module">document.querySelectorAll(`[data-blog-persistent]`).forEach(e=>{let t=document.querySelector(`.site-header`),n=document.getElementById(e.dataset.closingId||`blog-closing-cta`),r=e.querySelector(`a`),i=window.matchMedia(`(max-width: 980px)`),a=!1,o=!1,s=()=>{let t=!o&&(i.matches||a);e.inert=!t,e.setAttribute(`aria-hidden`,String(!t)),t?r?.removeAttribute(`tabindex`):r?.setAttribute(`tabindex`,`-1`)};s(),i.addEventListener(`change`,s),t&&new IntersectionObserver(([t])=>{a=!t.isIntersecting,e.dataset.headerAway=String(a),s()}).observe(t),n&&new IntersectionObserver(([t])=>{o=t.isIntersecting,e.dataset.closingVisible=String(o),s()},{threshold:.15}).observe(n)});</script><footer class="footer"><div><a class="brand footer-brand" href="/"><span class="brand-mark">MC</span><span>Miguel Casteleiro</span></a><p>E-commerce growth leadership for established companies.</p></div><div class="footer-links"><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/mcasteleiro/" rel="me">LinkedIn</a><a href="https://tryglim.ai/agencies/">Glim AI — AI visibility for agencies</a><a href="/contact/">Book a discovery call</a></div><p class="fine-print">© 2026 Miguel Casteleiro</p></footer><script>
+      const reveal = () => {
+        const elements = document.querySelectorAll('[data-reveal]');
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          elements.forEach((element) => element.setAttribute('data-visible', 'true'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.setAttribute('data-visible', 'true');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        elements.forEach((element) => observer.observe(element));
+      };
+      reveal();
+    </script></body></html>
