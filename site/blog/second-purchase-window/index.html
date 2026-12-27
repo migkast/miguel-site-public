@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="description" content="Use your own repurchase curve to find when first-time buyers return, assess retention fairly, and decide when to test retention spend."><meta name="keywords" content="second purchase window, ecommerce retention analysis, repurchase curve, second order rate, customer cohort analysis, retention spend"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><meta name="theme-color" content="#f4f0e8"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://miguelcasteleiro.com/blog/second-purchase-window/"><link rel="alternate" hreflang="en" href="https://miguelcasteleiro.com/blog/second-purchase-window/"><link rel="alternate" hreflang="x-default" href="https://miguelcasteleiro.com/blog/second-purchase-window/"><meta property="og:type" content="article"><meta property="og:title" content="Find the Second-Purchase Window Before Changing Retention Spend"><meta property="og:description" content="Use your own repurchase curve to find when first-time buyers return, assess retention fairly, and decide when to test retention spend."><meta property="og:url" content="https://miguelcasteleiro.com/blog/second-purchase-window/"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://miguelcasteleiro.com/images/miguel-headshot.jpg"><meta property="og:image:alt" content="Miguel Casteleiro, e-commerce growth advisor"><meta property="article:published_time" content="2026-12-27T00:11:44.429Z"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Find the Second-Purchase Window Before Changing Retention Spend"><meta name="twitter:description" content="Use your own repurchase curve to find when first-time buyers return, assess retention fairly, and decide when to test retention spend."><meta name="twitter:image" content="https://miguelcasteleiro.com/images/miguel-headshot.jpg"><script type="application/ld+json">{"@graph":[{"@type":"BlogPosting","author":{"@type":"Person","name":"Miguel Casteleiro","url":"https://miguelcasteleiro.com/"},"headline":"Find the Second-Purchase Window Before Changing Retention Spend","keywords":"Retention, Ecommerce, Customer Cohorts, Repeat Purchases, Analytics, second purchase window, ecommerce retention analysis, repurchase curve, second order rate, customer cohort analysis, retention spend","publisher":{"@type":"Person","name":"Miguel Casteleiro","url":"https://miguelcasteleiro.com/"},"description":"Use your own repurchase curve to find when first-time buyers return, assess retention fairly, and decide when to test retention spend.","dateModified":"2026-12-27T00:11:44.429Z","datePublished":"2026-12-27T00:11:44.429Z","url":"https://miguelcasteleiro.com/blog/second-purchase-window/","mainEntityOfPage":{"@type":"WebPage","@id":"https://miguelcasteleiro.com/blog/second-purchase-window/"}},{"@type":"FAQPage","mainEntity":[{"name":"How many customers do I need before the curve is reliable?","@type":"Question","acceptedAnswer":{"text":"There's no fixed threshold, but small cohorts produce jumpy curves. If monthly cohorts have only a few hundred first-time buyers, pool them by quarter and read the overall shape before slicing by segment. Be most suspicious of large differences in small segments.","@type":"Answer"}},{"name":"Can I use Shopify's built-in cohort report to find my window?","@type":"Question","acceptedAnswer":{"text":"It's a reasonable place to see broad patterns by first-order cohort. Its month-based periods aren't exact elapsed days, though, and Month 0 includes repeats in the same calendar month as the first order. If you need to tell day 30 from day 45, use order-level exports or a reporting setup that calculates days since first purchase.","@type":"Answer"}},{"name":"Should different products have different windows?","@type":"Question","acceptedAnswer":{"text":"Often, yes, if your catalog mixes replenishable and durable products or items with very different usage rates. Build the curve by first product or category where volume allows. If a single blended window drives all your lifecycle timing, some customers may be messaged far too early and others far too late.","@type":"Answer"}},{"name":"How often should we recalculate the window?","@type":"Question","acceptedAnswer":{"text":"Recalculate when something material changes: a new hero product, a large acquisition change, a pricing or packaging change, or a new subscription option. Otherwise, refreshing with newly matured cohorts each quarter is usually enough to catch drift without reacting to noise.","@type":"Answer"}},{"name":"What if most of our second orders happen within a few days of the first?","@type":"Question","acceptedAnswer":{"text":"Check the data rules first. Very short intervals can come from split orders, duplicates or customers adding a forgotten item. If they hold up as real buying occasions, your window is genuinely short, and the more useful question becomes what happens with the third order.","@type":"Answer"}}]}],"@context":"https://schema.org"}</script><title>Find the Second-Purchase Window Before Changing Retention Spend</title><link rel="stylesheet" href="/_astro/Footer.CWg5kkke.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="/" aria-label="Miguel Casteleiro home"><span class="brand-mark">MC</span><span>Miguel Casteleiro</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="/approach/">Approach</a><a href="/experience/">Experience</a><a href="/insights/">Insights</a><a href="/about/">About</a><a class="active" href="/blog/">Blog</a></nav><div class="header-actions"><div class="languages" aria-label="Language selection"><a class="active" href="/" lang="en">EN</a><a href="/pt/" lang="pt">PT</a><a href="/es/" lang="es">ES</a></div><a class="button button-small" href="/contact/">Book a discovery call</a></div></header><script type="module">var e=document.querySelector(`.menu-button`),t=document.querySelector(`#site-nav`);e?.addEventListener(`click`,()=>{let n=e.getAttribute(`aria-expanded`)===`true`;e.setAttribute(`aria-expanded`,String(!n)),t?.classList.toggle(`open`,!n)});</script><main id="main" class="blog-shell"><article class="blog-article"><header class="section blog-article-header"><div class="blog-article-kicker"><a href="/blog/">Blog</a><span aria-hidden="true">/</span><time datetime="2026-12-27T00:11:44.429Z">December 27, 2026</time></div><h1>Find the Second-Purchase Window Before Changing Retention Spend</h1><p class="blog-article-deck">Use your own repurchase curve to find when first-time buyers return, assess retention fairly, and decide when to test retention spend.</p><ul class="blog-tags" aria-label="Article topics"><li>Retention</li><li>Ecommerce</li><li>Customer Cohorts</li><li>Repeat Purchases</li><li>Analytics</li></ul></header><div class="section blog-article-layout"><aside class="blog-article-aside" aria-label="Article information"><p class="eyebrow">Field note</p><p>By Miguel Casteleiro</p><nav class="blog-toc" aria-labelledby="blog-toc-title"><p id="blog-toc-title">In this article</p><ol><li><a href="#what-a-second-purchase-window-measures">What a second-purchase window measures</a></li><li><a href="#how-to-build-the-curve-from-your-own-order-data">How to build the curve from your own order data</a></li><li><a href="#reading-the-curve-where-the-window-is-and-where-to-intervene">Reading the curve: where the window is and where to intervene</a></li><li><a href="#segment-before-you-change-spend">Segment before you change spend</a></li><li><a href="#where-benchmarks-fit">Where benchmarks fit</a></li><li><a href="#turning-the-window-into-a-retention-spend-decision">Turning the window into a retention spend decision</a></li><li><a href="#faq">FAQ</a></li></ol></nav><a class="blog-back-link" href="/blog/"><span aria-hidden="true">←</span> All articles</a></aside><div class="blog-prose"><p><strong>Before you call retention weak or move budget, learn when your first-time buyers place order two. Your own repurchase curve should set the deadline, not a benchmark.</strong></p>
+<p>Last updated: 2026-12-27</p>
+<p>Picture a retention review. Someone pulls a 30-day repeat rate, compares it with a benchmark, finds it low, and proposes a bigger post-purchase discount flow. Nobody has checked whether this brand's customers usually come back on day 25 or day 70.</p>
+<p>The <strong>second-purchase window</strong> is the period after a first order when your first-time customers are most likely to place their second. It is specific to your brand, and often to the first product someone bought. Find it before you judge retention. A customer who hasn't reordered by day 30 tells you very little if your buyers typically return around day 60. The same customer tells you a lot if most repeaters come back within three weeks.</p>
+<h2 id="what-a-second-purchase-window-measures">What a second-purchase window measures</h2>
+<p><strong>Second-purchase window:</strong> the span of elapsed days from a customer's first order in which most of the second orders from that first-purchase cohort occur. It has two parts:</p>
+<ul>
+<li><strong>Timing:</strong> when second orders happen, shown as a curve over days since the first order.</li>
+<li><strong>Level:</strong> what share of the original cohort has placed order two by a defined deadline.</li>
+</ul>
+<p>A third question often gets folded into the same conversation: whether more retention spend would cause enough extra second orders to pay for itself. That is an economic and causal question, and a timing curve can't answer it. The curve tells you when silence becomes informative. It doesn't tell you what to do about it.</p>
+<p>Keep those three questions apart and most retention debates get shorter.</p>
+<h2 id="how-to-build-the-curve-from-your-own-order-data">How to build the curve from your own order data</h2>
+<h3>Start with first-purchase cohorts</h3>
+<p>Group customers by the date of their first order, then measure what happens relative to that date. Shopify's <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" rel="noopener noreferrer">cohort analysis in its customer reports</a> works this way. It lets you compare customers at the same lifecycle age, so a November cohort and a March cohort are judged on the same days-since-purchase basis and not on the calendar.</p>
+<h3>Write down the event rules before you count</h3>
+<p>The metric you want looks like this:</p>
+<blockquote>
+<p>First-time buyers in the cohort with a second distinct order within N days ÷ all eligible first-time buyers in that cohort</p>
+</blockquote>
+<p>Every part of that sentence needs a rule:</p>
+<ul>
+<li><strong>Who is a first-time buyer.</strong> Exclude test orders and staff accounts. Decide how you treat guest checkouts and customers split across two email addresses, because identity gaps can make returning customers look new.</li>
+<li><strong>What counts as a distinct second order.</strong> A second transaction 40 minutes after the first may be a forgotten item, a split shipment or a duplicate. Pick a rule, such as treating orders within 24 hours as part of the first purchase, and document it. Same-day repeats can be real, but they shouldn't silently inflate your early curve.</li>
+<li><strong>Refunds and cancellations.</strong> Decide whether a fully refunded first or second order counts.</li>
+<li><strong>The denominator.</strong> Use the whole cohort, not only the customers who came back.</li>
+</ul>
+<h3>Use cumulative elapsed days, not calendar months</h3>
+<p>"Bought again by day 60" counts every second order from day 1 through day 60. A monthly cohort cell often counts something different. In Shopify's cohort report, Month 0 is the calendar month of the first order, so a customer who buys on the 2nd and the 29th, and one who buys on the 30th and the 31st, both show a repeat in Month 0. Their elapsed days differ completely. If your decision depends on day 30 versus day 45, export order-level data and calculate elapsed days directly.</p>
+<p>Check the definition of any "returning customer" metric too. Shopify notes that some of its customer reports reflect a customer's <strong>entire order history</strong>, not only orders inside the selected timeframe. A "returning customer" in a calendar period, an all-time repeat purchase rate and a second-order rate within N days are three different numbers. Name the one you're using.</p>
+<h3>Only judge cohorts that have had time to return</h3>
+<p>This is the error that most often makes retention look worse than it is. If you calculate a 90-day second-order rate across everyone acquired this year, customers who bought six weeks ago get counted as non-repeaters even though they've had only 42 days. A <a href="https://evaascarza.com/papers/ascarza_et_al_cns_18_author_copy.pdf" rel="noopener noreferrer">review of customer retention research by Ascarza and colleagues</a> warns that interpurchase-time calculations can be biased by this kind of right censoring, and recommends reporting retention by acquisition cohort.</p>
+<p>The practical fix: for a day-90 figure, include only cohorts whose first order is at least 90 days old. If you need to read young cohorts earlier, use a time-to-event method that handles incomplete follow-up, or compare them only at the ages they've reached.</p>
+<h3>Report the curve, not an average</h3>
+<p>An average days-to-second-order hides the shape. The median among repeaters is useful, but on its own it says nothing about how many of your first-time buyers ever reorder. A brand where 4% reorder with a median of 20 days and a brand where 25% reorder with a median of 20 days have very different problems.</p>
+<p>Plot the cumulative share of the cohort with order two at regular intervals, such as every 7 or 15 days, out to a horizon that suits your category. Label the cohort size and how many days of follow-up each cohort has.</p>
+<h2 id="reading-the-curve-where-the-window-is-and-where-to-intervene">Reading the curve: where the window is and where to intervene</h2>
+<p>Here is an illustrative example. The numbers are invented to show the method, not drawn from any brand.</p>
+<p>A skincare brand pools its January to March first-purchase cohorts: 4,200 customers, all with at least 120 days of follow-up.</p>
+<div class="blog-table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Days since first order</th>
+<th>Cumulative share with a second order</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>15</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>30</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>45</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>60</td>
+<td>13%</td>
+</tr>
+<tr>
+<td>90</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>120</td>
+<td>16%</td>
+</tr>
+</tbody></table></div>
+<p>Most of the growth happens between day 15 and day 45. That's when a typical first bottle runs out. After day 60 the curve flattens: only 3 more points arrive over the next two months. So the second-purchase window for this group is roughly day 15 to day 55.</p>
+<p>That gives you two useful marks:</p>
+<ol>
+<li><strong>Before the window opens</strong>, reminders and education can land when the customer is about to need the product. Messaging on day 5 may simply be early.</li>
+<li><strong>Where the curve slows</strong>, around day 55 to 60, a missing second order starts to mean something. Before that point, a customer who hasn't reordered is still inside normal behavior. After it, the odds of a natural return drop, and investigating or testing an intervention makes more sense.</li>
+</ol>
+<p>That second mark is your <strong>intervention point</strong>. Treat it as a diagnostic boundary, not a trigger to spend. It tells you when to start asking questions about customers who haven't come back. It doesn't tell you that a discount on day 60 will pay back.</p>
+<p>Before trusting the boundary, check that it holds across comparable cohorts. If the January cohort flattens at day 50 and the March cohort at day 80, find out why before you build a lifecycle program around either number.</p>
+<p>A late window isn't a retention failure in itself. If a furniture brand's curve barely moves until day 150, that may simply be its buying cycle. A low cumulative rate at the point where your own curve flattens is a stronger signal that something is wrong. It still doesn't tell you what.</p>
+<h2 id="segment-before-you-change-spend">Segment before you change spend</h2>
+<p>A blended curve can mislead. If you started acquiring more customers through a channel or offer that brings in lower-intent buyers, the blended second-order rate can fall even though nothing changed in the post-purchase experience. The mix moved, not the retention.</p>
+<p>Cut the curve by the factors most likely to change timing, where cohorts are large enough to read:</p>
+<ul>
+<li><strong>First product or category.</strong> Replenishable products and durable goods can have very different windows. One window across both may be wrong for each.</li>
+<li><strong>Acquisition channel or campaign</strong>, checking whether volume from each source changed over the period.</li>
+<li><strong>First-order discount or offer exposure.</strong> Heavily discounted first orders can bring in customers who behave differently later.</li>
+<li><strong>Subscription versus one-time purchase.</strong> Subscription renewals can swamp the one-time curve if mixed together.</li>
+<li><strong>Season or promotional period of acquisition.</strong> A Black Friday cohort may reorder on a different rhythm from a spring cohort.</li>
+<li><strong>Geography or fulfillment region</strong>, if delivery times or ranges differ.</li>
+</ul>
+<p>These cuts show where to look. They don't prove the segment caused the difference. A cut of 140 customers that looks dramatically better is more likely noise than insight, so pool months into quarters if needed before drawing conclusions.</p>
+<h2 id="where-benchmarks-fit">Where benchmarks fit</h2>
+<p>Benchmarks are useful for a rough sense of scale. They shouldn't set your intervention point or define what a "good" rate is for your brand.</p>
+<p><a href="https://www.bythenumbersapp.com/blog/cohort-analysis-ecommerce" rel="noopener noreferrer">By the Numbers' 2026 cohort benchmark</a> reports cumulative second-purchase rates of 6.6% by day 30, 9.5% by day 60, 11.4% by day 90, 15.0% by day 180 and 19.5% by day 365. It covers first purchases from September 2024 to August 2025 across 1,299 Shopify stores. The publisher notes that these stores use its analytics app and aren't a random sample of all stores.</p>
+<p><a href="https://www.theinterconnections.com/benchmarks/dtc-repeat-purchase" rel="noopener noreferrer">Interconnections' 2026 DTC repeat purchase benchmark</a> uses a different frame. It covers 17 managed DTC brands and 133 cohorts with six months of observation. Its median brand saw 5.17% of a cohort order again in the following month, falling to 1.49% by month five. Those are period-specific figures from a small, non-random set of brands. They can't be lined up against the cumulative figures above as if they measured the same thing.</p>
+<p>The gap between these two sources is the useful lesson. Cohort definition, sample, horizon and cumulative versus period framing all change the number. If your day-30 rate sits below a benchmark but your curve rises steeply through day 60, the benchmark is measuring a different buying cycle from yours.</p>
+<h2 id="turning-the-window-into-a-retention-spend-decision">Turning the window into a retention spend decision</h2>
+<p>Once you know where the window is and what share of each segment reorders by your intervention point, you can diagnose. The table below maps common curve patterns to what they may mean and what to check before budget moves.</p>
+<div class="blog-table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>What your curve shows</th>
+<th>What it may mean</th>
+<th>What to check before moving spend</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Low rate at day 30, steep rise to day 60–90</td>
+<td>Longer natural cycle; early judgments are premature</td>
+<td>Whether lifecycle messaging is timed for day 30 when need arrives later</td>
+</tr>
+<tr>
+<td>Low rate at your own intervention point, flat after</td>
+<td>Weak repeat demand or a broken post-purchase experience</td>
+<td>Product reviews, returns, delivery issues and first-product mix by segment</td>
+</tr>
+<tr>
+<td>Blended rate falling, segment curves stable</td>
+<td>Acquisition mix changed</td>
+<td>Channel and offer volumes by cohort; revisit acquisition targets, not retention budget</td>
+</tr>
+<tr>
+<td>Strong rate, concentrated in discounted segments</td>
+<td>Repeat behavior may depend on incentives</td>
+<td>Margin on second orders; whether discounts pull forward purchases that would happen anyway</td>
+</tr>
+<tr>
+<td>Windows differ widely between cohorts</td>
+<td>Seasonality, promotions or data rules</td>
+<td>Event definitions, duplicate or split orders, identity matching</td>
+</tr>
+</tbody></table></div>
+<p>Now bring in economics. More second orders after a retention push don't prove the push worked or paid off. Discounts can subsidize customers who would have returned anyway, or pull a purchase forward without adding one. The question to answer is incremental contribution: the margin from second orders that wouldn't have happened without the activity, minus discounts, messaging costs and any margin given away. If you haven't agreed what contribution and payback your business needs, settle that first. The guide to <a href="https://miguelcasteleiro.com/blog/profitable-ecommerce-targets/" rel="noopener noreferrer">setting profitable ecommerce targets</a> covers that groundwork.</p>
+<p>If you decide to test an intervention, the window supplies most of the test design:</p>
+<ul>
+<li><strong>Target cohort:</strong> for example, first-time buyers of the hero product without a second order by day 55.</li>
+<li><strong>Primary outcome:</strong> cumulative second-order rate by a set day, such as day 90, measured against a holdout group.</li>
+<li><strong>Time horizon:</strong> long enough to cover the rest of the window, so you don't declare victory on purchases pulled forward by a week.</li>
+<li><strong>Guardrail:</strong> contribution margin per customer or average order value, so a lift bought with deep discounts doesn't count as a win.</li>
+</ul>
+<p>Agree on what result would count as enough evidence before launch. The article on <a href="https://miguelcasteleiro.com/blog/ecommerce-experimentation-program-design/" rel="noopener noreferrer">how to design an ecommerce experimentation program</a> explains how to set decision metrics, guardrails and evidence standards in advance.</p>
+<p>My read is that this order of work is where most of the value sits. Building a second-purchase curve usually takes an analyst a few days. Skipping it can mean months of retention spend aimed at the wrong day or the wrong segment. This is also the kind of constraint diagnosis Miguel Casteleiro does in a growth advisory engagement: working out whether the problem is retention, acquisition mix or measurement before agreeing where budget goes. If retention keeps coming up as the culprit without anyone checking timing, <a href="https://miguelcasteleiro.com/blog/diagnose-stalled-ecommerce-growth/" rel="noopener noreferrer">diagnosing stalled ecommerce growth</a> puts it alongside the other constraints worth ruling out.</p>
+<p>Once you've set the window, report the cumulative rate at your intervention point by cohort as a standing metric so it gets reviewed alongside acquisition. A well-built <a href="https://miguelcasteleiro.com/blog/ecommerce-growth-scorecard-design/" rel="noopener noreferrer">ecommerce growth scorecard</a> is a natural home for it.</p>
+<h2 id="faq">FAQ</h2>
+<h3>How many customers do I need before the curve is reliable?</h3>
+<p>There's no fixed threshold, but small cohorts produce jumpy curves. If monthly cohorts have only a few hundred first-time buyers, pool them by quarter and read the overall shape before slicing by segment. Be most suspicious of large differences in small segments.</p>
+<h3>Can I use Shopify's built-in cohort report to find my window?</h3>
+<p>It's a reasonable place to see broad patterns by first-order cohort. Its month-based periods aren't exact elapsed days, though, and Month 0 includes repeats in the same calendar month as the first order. If you need to tell day 30 from day 45, use order-level exports or a reporting setup that calculates days since first purchase.</p>
+<h3>Should different products have different windows?</h3>
+<p>Often, yes, if your catalog mixes replenishable and durable products or items with very different usage rates. Build the curve by first product or category where volume allows. If a single blended window drives all your lifecycle timing, some customers may be messaged far too early and others far too late.</p>
+<h3>How often should we recalculate the window?</h3>
+<p>Recalculate when something material changes: a new hero product, a large acquisition change, a pricing or packaging change, or a new subscription option. Otherwise, refreshing with newly matured cohorts each quarter is usually enough to catch drift without reacting to noise.</p>
+<h3>What if most of our second orders happen within a few days of the first?</h3>
+<p>Check the data rules first. Very short intervals can come from split orders, duplicates or customers adding a forgotten item. If they hold up as real buying occasions, your window is genuinely short, and the more useful question becomes what happens with the third order.</p></div></div></article><section id="blog-closing-cta" class="section section-signal blog-closing-cta"><p class="eyebrow">Your next growth stage</p><h2>Let&rsquo;s grow your company.</h2><p>We&rsquo;ll find the real constraint, build the plan and turn it into profitable revenue.</p><a class="button" href="/contact/">Build your growth plan</a></section></main><aside class="blog-persistent-cta" data-blog-persistent data-closing-id="blog-closing-cta" aria-label="Grow your company"><div><span>Your next growth stage</span><strong>Turn the real constraint into profitable growth.</strong></div><a class="button button-small" href="/contact/">Let&rsquo;s grow your company</a></aside><script type="module">document.querySelectorAll(`[data-blog-persistent]`).forEach(e=>{let t=document.querySelector(`.site-header`),n=document.getElementById(e.dataset.closingId||`blog-closing-cta`),r=e.querySelector(`a`),i=window.matchMedia(`(max-width: 980px)`),a=!1,o=!1,s=()=>{let t=!o&&(i.matches||a);e.inert=!t,e.setAttribute(`aria-hidden`,String(!t)),t?r?.removeAttribute(`tabindex`):r?.setAttribute(`tabindex`,`-1`)};s(),i.addEventListener(`change`,s),t&&new IntersectionObserver(([t])=>{a=!t.isIntersecting,e.dataset.headerAway=String(a),s()}).observe(t),n&&new IntersectionObserver(([t])=>{o=t.isIntersecting,e.dataset.closingVisible=String(o),s()},{threshold:.15}).observe(n)});</script><footer class="footer"><div><a class="brand footer-brand" href="/"><span class="brand-mark">MC</span><span>Miguel Casteleiro</span></a><p>E-commerce growth leadership for established companies.</p></div><div class="footer-links"><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/mcasteleiro/" rel="me">LinkedIn</a><a href="https://tryglim.ai/agencies/">Glim AI — AI visibility for agencies</a><a href="/contact/">Book a discovery call</a></div><p class="fine-print">© 2026 Miguel Casteleiro</p></footer><script>
+      const reveal = () => {
+        const elements = document.querySelectorAll('[data-reveal]');
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          elements.forEach((element) => element.setAttribute('data-visible', 'true'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.setAttribute('data-visible', 'true');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        elements.forEach((element) => observer.observe(element));
+      };
+      reveal();
+    </script></body></html>
